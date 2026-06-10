@@ -1,0 +1,13 @@
+﻿<!DOCTYPE html><html><head><meta charset="UTF-8"></head><body>
+<div id="result">Testing...</div>
+<script src="data/teachers.js"></script>
+<script>
+var el = document.getElementById('result');
+if (window.__TEACHERS_DATA__) {
+  var d = window.__TEACHERS_DATA__;
+  el.textContent = 'OK: ' + d.teachers.length + ' teachers, ' + d.metadata.total_teachers + ' total';
+} else {
+  el.textContent = 'FAIL: __TEACHERS_DATA__ not found';
+}
+</script>
+</body></html>
